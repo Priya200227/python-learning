@@ -4,7 +4,9 @@
 > **Section:**
 > [What is an API? | Introduction to APIs - CampusX](https://www.youtube.com/watch?v=WJKsPchji0Q)
 > 
-> [Complete APIs Crash Course in 14 Minutes — Vishakha Sadhwani](https://www.youtube.com/watch?v=UXA8MJUWUqU&t=48s)
+> [Complete APIs Crash Course in 14 Minutes - Vishakha Sadhwani](https://www.youtube.com/watch?v=UXA8MJUWUqU&t=48s)
+>
+> **Purpose:**
 
 
 ---
@@ -113,7 +115,7 @@ A typical request/response interaction follows this sequence:
 2. The request identifies a server and resource/endpoint.
 3. The request may include query parameters, headers, and a body.
 4. The server validates the request and performs the requested operation.
-5. The server returns an HTTP status code, headers, and—often—a response body.
+5. The server returns an HTTP status code, headers, and-often-a response body.
 6. The client checks the result and handles success or failure.
 
 ### Example request
@@ -543,7 +545,7 @@ These distinctions make the notes more precise:
 
 ## References
 
-- [Complete APIs Crash Course in 14 Minutes — Vishakha Sadhwani](https://www.youtube.com/watch?v=UXA8MJUWUqU&t=48s)
+- [Complete APIs Crash Course in 14 Minutes - Vishakha Sadhwani](https://www.youtube.com/watch?v=UXA8MJUWUqU&t=48s)
 - [What is an API? | Introduction to APIs - CampusX](https://www.youtube.com/watch?v=WJKsPchji0Q)
 - [MDN: HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview)
 - [MDN: HTTP request methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods)
