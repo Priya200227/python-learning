@@ -1,10 +1,7 @@
 # APIs & HTTP
 
 >[!NOTE]
-> **Section:**
-> [What is an API? | Introduction to APIs - CampusX](https://www.youtube.com/watch?v=WJKsPchji0Q)
-> 
-> [Complete APIs Crash Course in 14 Minutes - Vishakha Sadhwani](https://www.youtube.com/watch?v=UXA8MJUWUqU&t=48s)
+> **Section:** CampusX - [What is an API? | Introduction to APIs](https://www.youtube.com/watch?v=WJKsPchji0Q) , Vishakha Sadhwani [Complete APIs Crash Course in 14 Minutes (https://www.youtube.com/watch?v=UXA8MJUWUqU&t=48s)
 >
 > **Purpose:**
 
