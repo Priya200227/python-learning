@@ -21,9 +21,7 @@
 - [9. API Infrastructure and Operational Concerns](#9-api-infrastructure-and-operational-concerns)
 - [10. Python API Frameworks](#10-python-api-frameworks)
 - [11. Important Distinctions and Corrections](#11-important-distinctions-and-corrections)
-- [12. Practical Learning Roadmap](#12-practical-learning-roadmap)
-- [13. Revision Checklist](#13-revision-checklist)
-- [14. Glossary](#14-glossary)
+- [12. Glossary](#14-glossary)
 - [References](#references)
 
 ---
