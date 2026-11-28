@@ -1,13 +1,11 @@
 # APIs & HTTP
 
-> Learning notes on Application Programming Interfaces (APIs), HTTP, common API styles, and how APIs connect modern applications—including AI-powered systems.
->
-> **Learning sources:**
+>[!NOTE]
+> **Section:**
 > [What is an API? | Introduction to APIs - CampusX](https://www.youtube.com/watch?v=WJKsPchji0Q)
 > 
 > [Complete APIs Crash Course in 14 Minutes — Vishakha Sadhwani](https://www.youtube.com/watch?v=UXA8MJUWUqU&t=48s)
-> 
-> **Notes format:** Concept summaries, comparisons, examples, and revision checklist.
+
 
 ---
 
@@ -514,88 +512,9 @@ These distinctions make the notes more precise:
 - **JSON is common, not universal:** APIs may use XML, binary formats, plain text, or other representations.
 - **JWT validation:** Signature validation alone is not a complete authorization policy. Expiration, claims, permissions, and application requirements must also be considered.
 
-## 12. Practical Learning Roadmap
+---
 
-These notes cover the concepts and comparisons. To turn them into working knowledge, follow this sequence.
-
-### Stage 1 — Understand HTTP and API basics
-
-Learn and practice:
-
-- Client/server and request/response.
-- URLs, paths, query parameters, headers, and bodies.
-- JSON.
-- HTTP methods and common status codes.
-- REST conventions.
-- API documentation and authentication basics.
-
-**Practice:** Use an API client such as Postman or an interactive API documentation page to send requests and inspect responses.
-
-### Stage 2 — Consume an API using Python
-
-Use a synchronous HTTP client such as `requests` and practise:
-
-- Making `GET` and `POST` requests.
-- Sending query parameters, headers, and JSON.
-- Reading status codes, headers, and response bodies.
-- Handling HTTP errors and network exceptions.
-- Setting timeouts.
-- Handling pagination and rate limits.
-- Validating returned data with Pydantic.
-- Reading credentials from environment variables rather than hardcoding them.
-
-**Mini-project idea:** Build a public-API data collector that retrieves records, validates the response, handles failures, and saves clean data to JSON or CSV.
-
-### Stage 3 — Build a small API using FastAPI
-
-Practise:
-
-- Creating a FastAPI application and routes.
-- Path and query parameters.
-- Request bodies and Pydantic models.
-- Response models and status codes.
-- Error handling.
-- Basic CRUD operations.
-- Exploring generated documentation at `/docs`.
-- Testing endpoints with pytest and FastAPI's test tools.
-
-**Mini-project idea:** Build an API that serves, filters, and paginates the records collected in Stage 2.
-
-### Stage 4 — Learn reliability and AI integrations
-
-Once the basics are comfortable, practise:
-
-- API-key handling and secret management.
-- Timeouts, rate limits, retries, and error handling.
-- Calling a model provider's API.
-- Validating inputs and outputs.
-- Async HTTP requests with `httpx` after synchronous requests are familiar.
-- Streaming, webhooks, and more advanced patterns when a project requires them.
-
-Do not try to master REST, GraphQL, SOAP, gRPC, WebSockets, webhooks, and WebRTC in implementation-level detail all at once. Understand their purpose first, then deepen the relevant ones through projects.
-
-## 13. Revision Checklist
-
-Use this checklist to test understanding without looking at the notes.
-
-- [ ] Can I explain what an API is using a real-world analogy?
-- [ ] Can I distinguish an API, endpoint, HTTP, and JSON?
-- [ ] Can I describe the full HTTP request/response cycle?
-- [ ] Can I identify the method, path, query parameters, headers, and body in a request?
-- [ ] Can I explain GET, POST, PUT, PATCH, and DELETE?
-- [ ] Can I explain safe and idempotent methods at a basic level?
-- [ ] Can I interpret common 2xx, 4xx, and 5xx status codes?
-- [ ] Can I explain REST and its common trade-offs?
-- [ ] Can I compare REST, GraphQL, SOAP, and gRPC?
-- [ ] Can I distinguish WebSockets, webhooks, and WebRTC?
-- [ ] Can I describe three ways APIs are used in AI applications?
-- [ ] Can I explain authentication vs authorization?
-- [ ] Can I explain rate limiting, API gateways, logging, monitoring, and OpenAPI?
-- [ ] Can I call an API from Python with a timeout and proper error handling?
-- [ ] Can I build and test a basic FastAPI endpoint?
-- [ ] Can I explain how I would protect API credentials and avoid committing them to Git?
-
-## 14. Glossary
+## 12. Glossary
 
 | Term | Short definition |
 |---|---|
@@ -632,9 +551,3 @@ Use this checklist to test understanding without looking at the notes.
 - [FastAPI: Tutorial](https://fastapi.tiangolo.com/tutorial/)
 - [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
 - [Model Context Protocol documentation](https://modelcontextprotocol.io/introduction)
-
----
-
-## Learning Reflection
-
-**What I learned:** APIs provide a defined way for software components to communicate. HTTP methods, request/response structure, data formats, authentication, and error handling form the foundation of many web integrations. Different API styles serve different requirements, and APIs are especially important in AI applications because they connect models with tools, data, and real-world workflows.
